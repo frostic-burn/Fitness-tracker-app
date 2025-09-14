@@ -31,7 +31,7 @@ interface ExerciseMetrics {
   duration: number
 }
 
-const POSE_TRACKER_API_KEY = "7b9de93b-3000-4201-9d61-1bcabc5a74b2"
+const POSE_TRACKER_API_KEY = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 const POSE_API_ENDPOINT = "https://api.posetracker.ai/v1/analyze"
 
 export default function PoseTracker({
